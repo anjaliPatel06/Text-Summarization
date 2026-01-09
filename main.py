@@ -17,15 +17,15 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-MODEL_NAME = "./model"
+MODEL_NAME = "PatelAnjali/bart-text-summarizer"
 
 tokenizer = BartTokenizer.from_pretrained(MODEL_NAME)
 model = BartForConditionalGeneration.from_pretrained(MODEL_NAME)
 
 summarizer = pipeline(
     "summarization",
-    model="./model",
-    tokenizer="./model"
+    model=MODEL_NAME,
+    tokenizer=MODEL_NAME
 )
 
 class TextInput(BaseModel):
