@@ -2,9 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from transformers import BartTokenizer,BartForConditionalGeneration
 import torch
-from transformers import GenerationConfig
 from transformers import pipeline
 
 app = FastAPI()
