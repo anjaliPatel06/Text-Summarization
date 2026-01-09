@@ -1,0 +1,18 @@
+# virtual environment
+venv/
+.env/
+
+# model files (VERY IMPORTANT)
+model/
+*.bin
+*.pt
+*.ckpt
+*.h5
+*.safetensors
+
+# python cache
+__pycache__/
+*.pyc
+
+# system files
+.DS_Store

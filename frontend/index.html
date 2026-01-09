@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BART Text Summarizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+<div class="container">
+    <h1>BART Text Summarizer</h1>
+    <p class="subtitle">
+        Enter long text and get a concise summary using a fine-tuned BART model.
+    </p>
+
+    <textarea
+        id="inputText"
+        placeholder="Paste or type your text here..."
+    ></textarea>
+
+    <button onclick="summarizeText()">Summarize</button>
+
+    <div class="loader" id="loader">Summarizing...</div>
+
+    <div class="output-box">
+        <h3>Summary</h3>
+        <p id="outputText">Your summary will appear here.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
